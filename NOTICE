@@ -1,0 +1,16 @@
+MakoXC
+Copyright 2026 The MakoXC Authors
+
+The MakoXC Authors are Haozhi Han, Fusong Ju, Jing Bai, Ruge Zhang, Xiang Zhao,
+Liang Yuan, Yunquan Zhang, Ting Cao, Yunxin Liu, Yifeng Chen and Kun Li.
+
+MakoXC is described in:
+
+  H. Han, F. Ju, J. Bai, R. Zhang, X. Zhao, L. Yuan, Y. Zhang, T. Cao, Y. Liu,
+  Y. Chen, K. Li. MakoXC: Rearchitecting DFT Exchange-Correlation with
+  Matrix-Aligned and Knowledge-Organized Sparsity. SC26: International
+  Conference for High Performance Computing, Networking, Storage and Analysis,
+  2504-2520 (2026). DOI 10.1109/SC51908.2026.00152,
+  https://arxiv.org/abs/2609.01025
+
+Please cite this paper in publications that use MakoXC or software containing it.

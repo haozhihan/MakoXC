@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use MakoXC, please cite the paper below."
+type: software
+title: MakoXC
+version: 0.2.0
+date-released: 2026-12-29
+license: Apache-2.0
+repository-code: "https://github.com/haozhihan/MakoXC"
+authors: &authors
+  - {family-names: Han, given-names: Haozhi}
+  - {family-names: Ju, given-names: Fusong}
+  - {family-names: Bai, given-names: Jing}
+  - {family-names: Zhang, given-names: Ruge}
+  - {family-names: Zhao, given-names: Xiang}
+  - {family-names: Yuan, given-names: Liang}
+  - {family-names: Zhang, given-names: Yunquan}
+  - {family-names: Cao, given-names: Ting}
+  - {family-names: Liu, given-names: Yunxin}
+  - {family-names: Chen, given-names: Yifeng}
+  - {family-names: Li, given-names: Kun}
+preferred-citation:
+  type: conference-paper
+  title: "MakoXC: Rearchitecting DFT Exchange-Correlation with Matrix-Aligned and Knowledge-Organized Sparsity"
+  authors: *authors
+  collection-title: "SC26: International Conference for High Performance Computing, Networking, Storage and Analysis"
+  conference: {name: "SC26"}
+  year: 2026
+  month: 11
+  start: 2504
+  end: 2520
+  doi: 10.1109/SC51908.2026.00152
+  url: "https://arxiv.org/abs/2609.01025"
+  publisher: {name: "IEEE Computer Society"}

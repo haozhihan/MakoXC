@@ -1,0 +1,10 @@
+{"mol": "w30", "basis": "def2-svp", "natm": 90, "nao": 720, "ngrid": 1010940, "native": 0.6515, "mako": 0.3565, "network": 0.335, "dexc": 2.8907720661663916e-09, "dv": 1.4564616790391227e-08, "gauxc": 1.1318}
+{"mol": "w60", "basis": "def2-svp", "natm": 180, "nao": 1440, "ngrid": 2021880, "native": 1.2714, "mako": 0.7026, "network": 0.6303, "dexc": 6.232539817574434e-09, "dv": 1.0221003543531282e-08, "gauxc": 2.9594}
+{"mol": "w120", "basis": "def2-svp", "natm": 360, "nao": 2880, "ngrid": 4043760, "native": 2.5611, "mako": 1.4069, "network": 1.2316, "dexc": 5.618858267553151e-09, "dv": 1.4372967371834022e-08}
+{"mol": "gly30", "basis": "def2-svp", "natm": 213, "nao": 2154, "ngrid": 2603018, "native": 1.6313, "mako": 0.8815, "network": 0.8145, "dexc": -7.821540748409461e-09, "dv": 8.226112679921016e-09}
+{"mol": "gly60", "basis": "def2-svp", "natm": 423, "nao": 4284, "ngrid": 5172338, "native": 3.2111, "mako": 1.7213, "network": 1.5874, "dexc": 2.646629582159221e-10, "dv": 7.589265271779055e-09}
+{"mol": "w30", "basis": "def2-tzvp", "natm": 90, "nao": 1290, "ngrid": 1010940, "native": 0.6872, "mako": 0.3866, "network": 0.3354, "dexc": 6.276138719840674e-09, "dv": 8.67818239491669e-09, "gauxc": 1.6937}
+{"mol": "w60", "basis": "def2-tzvp", "natm": 180, "nao": 2580, "ngrid": 2021880, "native": 1.5975, "mako": 0.7698, "network": 0.6292, "dexc": -7.269704838108737e-09, "dv": 3.0740135048556994e-08, "gauxc": 4.7371}
+{"mol": "w120", "basis": "def2-tzvp", "natm": 360, "nao": 5160, "ngrid": 4043760, "native": 3.6097, "mako": 1.5727, "network": 1.2296, "dexc": 4.172079570707865e-09, "dv": 1.9630220393640485e-08}
+{"mol": "gly30", "basis": "def2-tzvp", "natm": 213, "nao": 4303, "ngrid": 2603018, "native": 1.6858, "mako": 0.9734, "network": 0.8147, "dexc": 2.472916094120592e-09, "dv": 9.873260042869703e-09}
+{"mol": "gly60", "basis": "def2-tzvp", "natm": 423, "nao": 8563, "ngrid": 5172338, "native": 3.3382, "mako": 1.9104, "network": 1.5895, "dexc": -4.815092324861325e-09, "dv": 1.3999048698032368e-08}

@@ -1,0 +1,4 @@
+include Makefile LICENSE NOTICE CITATION.cff
+recursive-include src *
+recursive-include include *
+recursive-include tests *.py
